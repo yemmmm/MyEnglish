@@ -3,6 +3,7 @@ package com.example.myenglish.core.database.entity
 import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
+import androidx.room.PrimaryKey
 
 /**
  * 词汇-分类关联实体类

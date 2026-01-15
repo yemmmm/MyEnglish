@@ -20,7 +20,7 @@ import com.example.myenglish.core.database.entity.WordEntity
  * Uses Room database with six tables:
  * - words: Vocabulary entries
  * - users: User accounts
- * - learning_progress: SM-2 algorithm tracking
+ * - learning_progress: FSRS algorithm tracking (with SM-2 backward compatibility)
  * - word_categories: Vocabulary categories/tags
  * - word_category_relations: Many-to-many relationship between words and categories
  * - study_sessions: Study session records for analytics
@@ -34,7 +34,7 @@ import com.example.myenglish.core.database.entity.WordEntity
         WordCategoryRelationEntity::class,
         StudySessionEntity::class
     ],
-    version = 2,
+    version = 3,
     exportSchema = true
 )
 abstract class MyEnglishDatabase : RoomDatabase() {

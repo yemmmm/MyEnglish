@@ -76,3 +76,38 @@ Server requires these environment variables (set in `server/.env` or system envi
 - Server creates tables automatically on startup via `db.create_all()`
 - CORS is enabled for all origins on `/api/*` routes
 - All database operations use coroutines/Flow in Android, SQLAlchemy ORM in Flask
+
+## Issue Tracking Guidelines
+
+**All issues encountered during development must be documented.**
+
+When encountering and solving any problem, create/update an entry in `docs/ISSUES_ARCHIVE.md` following this format:
+
+```markdown
+### 问题X: [问题标题]
+
+**错误信息:**
+```
+[错误信息]
+```
+
+**原因:**
+[问题原因分析]
+
+**解决方案:**
+[解决方案说明]
+
+**影响范围:**
+[影响的文件/模块]
+
+**状态:** [✅ 已解决 / 🚧 进行中 / ⏳ 待解决]
+```
+
+**Important:**
+- Always document compilation errors, runtime errors, and unexpected behaviors
+- Include the exact error message when possible
+- Describe the root cause and how it was fixed
+- List all files or components that were affected
+- This helps with troubleshooting and prevents future developers from making the same mistakes
+
+**Current Issue Archive:** `docs/ISSUES_ARCHIVE.md`
